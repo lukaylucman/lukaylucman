@@ -83,5 +83,3 @@ I build digital experiences where code, creativity and learning intersect. Curre
 </p>
 
 <p align="center"><code>Always curious. Always learning. Always building.</code></p>
-
-<sub>Animated console adapted from [GitHub Profile Console](https://github.com/wildanniam/GitHub-Profile-Console) by Wildan Syukri Niam (MIT).</sub>
