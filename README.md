@@ -78,20 +78,7 @@ I build digital experiences where code, creativity and learning intersect. Curre
 <img width="100%" src="https://raw.githubusercontent.com/lukaylucman/lukaylucman/output/pacman-contribution-graph.svg" alt="Contribution Pac-Man" />
 </picture>
 
-
-## 05 / Developer Arcade
-
-> `Initializing simulation...`
-
-<div align="center">
-  <img src="./assets/cyber-samurai.svg" width="100%" alt="Cyber Samurai Animation" />
-</div>
-
-<div align="center">
-  <sub>CYBER SAMURAI // NEON DISTRICT</sub>
-</div>
-
-## 06 / Connect
+## 05 / Connect
 
 <p align="center">
 <a href="https://www.linkedin.com/in/lucky-luqmanul-hakim-16319437b"><img width="35" src="https://img.shields.io/badge/in-245D9A?style=flat-square" alt="LinkedIn" /></a>&nbsp;
