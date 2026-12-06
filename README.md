@@ -36,29 +36,34 @@ I build digital experiences where code, creativity and learning intersect. Curre
 <a href="https://ceki-score-tracker.web.app"><img width="49%" src="./assets/blue-project-ceki.svg" alt="Ceki Score" /></a>
 </p>
 
-## 03 / Developer toolkit
 
-**Languages & frontend**
+## 03 / Developer Toolkit
 
-<img alt="HTML" src="https://img.shields.io/badge/HTML-183653?style=for-the-badge&logo=html5&logoColor=A6D2FF" />
-<img alt="CSS" src="https://img.shields.io/badge/CSS-183653?style=for-the-badge&logo=css&logoColor=A6D2FF" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-183653?style=for-the-badge&logo=javascript&logoColor=A6D2FF" />
-<img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-183653?style=for-the-badge&logo=tailwindcss&logoColor=A6D2FF" />
-<img alt="React" src="https://img.shields.io/badge/React-183653?style=for-the-badge&logo=react&logoColor=A6D2FF" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-183653?style=for-the-badge&logo=nextdotjs&logoColor=A6D2FF" />
-<img alt="Vite" src="https://img.shields.io/badge/Vite-183653?style=for-the-badge&logo=vite&logoColor=A6D2FF" />
-<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-183653?style=for-the-badge&logo=bootstrap&logoColor=A6D2FF" />
+#### Languages
 
-**Programming & infrastructure**
+<p>
+<img src="https://img.shields.io/badge/C-162E46?style=for-the-badge&logo=c&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/C++-162E46?style=for-the-badge&logo=cplusplus&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Python-162E46?style=for-the-badge&logo=python&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/JavaScript-162E46?style=for-the-badge&logo=javascript&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/HTML-162E46?style=for-the-badge&logo=html5&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/CSS-162E46?style=for-the-badge&logo=css&logoColor=8DC6FF" />
+</p>
 
-<img alt="C" src="https://img.shields.io/badge/C-183653?style=for-the-badge&logo=c&logoColor=A6D2FF" />
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-183653?style=for-the-badge&logo=cplusplus&logoColor=A6D2FF" />
-<img alt="Python" src="https://img.shields.io/badge/Python-183653?style=for-the-badge&logo=python&logoColor=A6D2FF" />
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-183653?style=for-the-badge&logo=firebase&logoColor=A6D2FF" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-183653?style=for-the-badge&logo=nodedotjs&logoColor=A6D2FF" />
-<img alt="Git" src="https://img.shields.io/badge/Git-183653?style=for-the-badge&logo=git&logoColor=A6D2FF" />
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-183653?style=for-the-badge&logo=github&logoColor=A6D2FF" />
-<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-183653?style=for-the-badge" />
+#### Frameworks & Libraries
+
+<p>
+<img src="https://img.shields.io/badge/React-162E46?style=for-the-badge&logo=react&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Next.js-162E46?style=for-the-badge&logo=nextdotjs&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Tailwind_CSS-162E46?style=for-the-badge&logo=tailwindcss&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Bootstrap-162E46?style=for-the-badge&logo=bootstrap&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Vite-162E46?style=for-the-badge&logo=vite&logoColor=8DC6FF" />
+</p>
+
+#### Backend & Deployment
+
+<p>
+<img src="https://img.shields.io/badge/Firebase-162E46?style=for-the-badge&logo=firebase&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Node.js-162E46?style=for-the-badge&logo=nodedotjs&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Vercel-162E46?style=for-the-badge&logo=vercel&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Netlify-162E46?style=for-the-badge&logo=netlify&logoColor=8DC6FF" />
+</p>
+
+#### Development & Design
+
+<p>
+<img src="https://img.shields.io/badge/Git-162E46?style=for-the-badge&logo=git&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/GitHub-162E46?style=for-the-badge&logo=github&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/VS_Code-162E46?style=for-the-badge&logoColor=8DC6FF" /> <img src="https://img.shields.io/badge/Canva-162E46?style=for-the-badge&logo=canva&logoColor=8DC6FF" />
+</p>
+
+<br>
 
 ## 04 / Activity monitor
 
