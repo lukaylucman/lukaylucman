@@ -30,8 +30,8 @@ I build digital experiences where code, creativity and learning intersect. Curre
 ## 02 / Selected work
 
 <p align="center">
-<a href="https://github.com/lukaylucman?tab=repositories"><img width="49%" src="./assets/blue-project-arelio.svg" alt="Arelio — in development" /></a>
-<a href="https://codestart.web.app"><img width="49%" src="./assets/blue-project-codestart.svg" alt="CodeStart" /></a>
+<a href="https://arelio.web.app"><img width="49%" src="./assets/blue-project-arelio.svg" alt="Arelio — in development" /></a>
+<a href="https://codeestart.web.app"><img width="49%" src="./assets/blue-project-codestart.svg" alt="CodeStart" /></a>
 <a href="https://lukaylucmann.web.app"><img width="49%" src="./assets/blue-project-portfolio.svg" alt="Personal portfolio" /></a>
 <a href="https://ceki-score-tracker.web.app"><img width="49%" src="./assets/blue-project-ceki.svg" alt="Ceki Score" /></a>
 </p>
